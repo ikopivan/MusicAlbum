@@ -12,7 +12,7 @@ h1, h2, h3, p, ul {
 h2, h3 {
     font-size: 1.1em;
 }
-/* Flexbox располагает пункты меню в одну строку. */
+
 .menu {
     display: flex;
     flex-wrap: wrap;
@@ -67,7 +67,7 @@ h2, h3 {
     width: 90%;
     margin: 0.75rem auto;
 }
-/* Родитель задаёт три колонки и четыре одинаковые строки. */
+
 .gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -75,7 +75,7 @@ h2, h3 {
     height: 14vw;
     min-height: 12rem;
 }
-/* Левая группа занимает все четыре строки и использует их через subgrid. */
+
 .gallery-left {
     display: grid;
     grid-column: 1;
@@ -89,7 +89,7 @@ h2, h3 {
 .gallery-bottom {
     grid-row: 3 / 5;
 }
-/* Правая группа наследует и строки, и две колонки родителя. */
+
 .gallery-right {
     display: grid;
     grid-column: 2 / 4;
@@ -168,7 +168,7 @@ h2, h3 {
     text-decoration: underline;
     cursor: pointer;
 }
-/* Все карточки используют одни и те же две колонки sidebar. */
+
 .sidebar {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -212,7 +212,7 @@ h2, h3 {
     color: #555;
     text-align: center;
 }
-/* Обычный медиазапрос: это не контейнерный запрос из запрещённого списка. */
+
 @media (max-width: 700px) {
     .content {
         grid-template-columns: 1fr;
