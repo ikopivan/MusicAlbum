@@ -7,119 +7,111 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="header">
-        <h1 class="logo">Музыкальные альбомы</h1>
+    <nav aria-label="Основное меню">
         <ul class="menu">
-            <li class="menu-item"><a class="active menu-link" href="page.html" aria-current="page">Главная</a></li><!--
-            --><li class="menu-item"><a href="album.html" class="menu-link">Trench</a></li><!--
-            --><li class="menu-item"><a href="table.html" class="menu-link">Каталог</a></li><!--
-            --><li class="menu-item"><a href="#recommendations" class="menu-link">Что послушать</a></li>
+            <li><a class="menu-link active" href="page.html" aria-current="page">Главная</a></li>
+            <li><a class="menu-link" href="album.html">Trench</a></li>
+            <li><a class="menu-link" href="table.html">Каталог</a></li>
+            <li><a class="menu-link" href="#recommendations">Что послушать</a></li>
         </ul>
-    </div>
-
-    <div class="container">
-        <div class="gallery">
-            <a class="gallery-item lowered gallery-gap" href="album.html"><img src="images/trench.jpg" alt="twenty one pilots — Trench" class="gallery-image"></a><!--
-            --><a class="gallery-item gallery-gap" href="#the-search"><img src="images/the-search.jpg" alt="NF — The Search" class="gallery-image"></a><!--
-            --><a class="gallery-item lowered gallery-gap" href="#hit-me-hard-and-soft"><img src="images/hit-me-hard-and-soft.jpg" alt="Billie Eilish — HIT ME HARD AND SOFT" class="gallery-image"></a><!--
-            --><a class="gallery-item gallery-gap" href="#elfiyskaya-rukopis"><img src="images/elfiyskaya-rukopis.jpg" alt="Эпидемия — Эльфийская рукопись" class="gallery-image"></a><!--
-            --><a class="gallery-item lowered" href="#low-roar-0"><img src="images/low-roar-0.jpg" alt="Low Roar — 0" class="gallery-image"></a>
+    </nav>
+    <header class="header">
+        <h1 class="logo">Музыкальные альбомы</h1>
+        <div class="search">
+            <input class="search-input" type="search" name="q" placeholder="Поиск по странице" aria-label="Название альбома или исполнителя (поиск пока не работает)">
+            <button class="search-button" type="button">Найти</button>
         </div>
+    </header>
 
-        <div class="artists">
-            <div class="artist">
-                <img src="images/trench.jpg" alt="Обложка Trench" class="artist-image"></a>
-                <h2 class="artist-title">twenty one pilots</h2><p>Альтернативная музыка</p>
-            </div><!--
-            --><div class="artist">
-                <img src="images/the-search.jpg" alt="Обложка The Search" class="artist-image"></a>
-                <h2 class="artist-title">NF</h2><p>Хип-хоп</p>
-            </div><!--
-            --><div class="artist">
-                <img src="images/hit-me-hard-and-soft.jpg" alt="Обложка HIT ME HARD AND SOFT" class="artist-image"></a>
-                <h2 class="artist-title">Billie Eilish</h2><p>Альтернативный поп</p>
-            </div><!--
-            --><div class="artist">
-                <img src="images/elfiyskaya-rukopis.jpg" alt="Обложка Эльфийская рукопись" class="artist-image"></a>
-                <h2 class="artist-title">Эпидемия</h2><p>Метал</p>
-            </div><!--
-            --><div class="artist">
-                <img src="images/low-roar-0.jpg" alt="Обложка альбома 0" class="artist-image"></a>
-                <h2 class="artist-title">Low Roar</h2><p>Инди и электроника</p>
-            </div><!--
-            --><div class="artist">
-                <img src="images/heroes-and-villains.jpg" alt="Обложка HEROES &amp; VILLAINS" class="artist-image"></a>
-                <h2 class="artist-title">Metro Boomin</h2><p>Хип-хоп</p>
+    <main class="container">
+        <div class="gallery" aria-label="Обложки альбомов">
+            <div class="gallery-left">
+                <a class="gallery-item gallery-top" href="album.html"><img src="images/trench.jpg" alt="twenty one pilots — Trench" class="gallery-image"></a>
+                <a class="gallery-item gallery-bottom" href="#the-search"><img src="images/the-search.jpg" alt="NF — The Search" class="gallery-image"></a>
+            </div>
+            <div class="gallery-right">
+                <a class="gallery-item gallery-wide" href="#hit-me-hard-and-soft"><img src="images/hit-me-hard-and-soft.jpg" alt="Billie Eilish — HIT ME HARD AND SOFT" class="gallery-image"></a>
+                <a class="gallery-item" href="#elfiyskaya-rukopis"><img src="images/elfiyskaya-rukopis.jpg" alt="Эпидемия — Эльфийская рукопись" class="gallery-image"></a>
+                <a class="gallery-item" href="#low-roar-0"><img src="images/low-roar-0.jpg" alt="Low Roar — 0" class="gallery-image"></a>
             </div>
         </div>
 
-        <div class="columns">
-            <div class="column column-gap" id="trench">
-                <div class="feature">
+        <div class="content">
+            <div class="articles">
+                <article class="feature" id="trench" tabindex="-1">
+                    <h2 class="feature-title">Trench</h2>
                     <div class="feature-text">
-                        <h2 class="feature-title">Trench</h2>
                         <p class="article-paragraph"><b>twenty one pilots · 2018</b></p>
                         <p class="article-paragraph">Trench сочетает альтернативный рок, электронную музыку и хип-хоп. Плотный бас, живые ударные и смены вокальной подачи создают напряжённое, но мелодичное звучание.</p>
                         <p class="article-paragraph">Через образ вымышленного мира группа говорит о страхах, сопротивлении и поддержке.</p>
                         <p class="article-paragraph">Переход от энергичных Jumpsuit и Levitate к спокойной Leave the City делает альбом цельным музыкальным путешествием.</p>
                         <p class="more"><a class="button" href="album.html">Подробнее »</a></p>
-                    </div><!--
-                    --><a class="feature-image" href="album.html"><img src="images/trench.jpg" alt="Обложка альбома Trench" class="feature-cover"></a>
-                </div>
-            </div><!--
-
-            --><div class="column column-gap editorial" id="recommendations">
-                <div class="editorial-content">
-                    <h2 class="editorial-title">Что послушать</h2>
+                    
+                    </div>
+                    <a class="feature-image" href="album.html"><img src="images/trench.jpg" alt="Обложка альбома Trench" class="feature-cover"></a>
+                </article>
+                <article class="feature editorial" id="recommendations" tabindex="-1">
+                    <h2 class="feature-title">Что послушать</h2>
+                    <a class="feature-image" href="#low-roar-0"><img src="images/low-roar-0.jpg" alt="Обложка альбома Low Roar — 0" class="feature-cover"></a>
+                    <div class="feature-text">
                     <p class="article-paragraph">Альтернативная музыка, хип-хоп, поп и метал — альбомы любимых исполнителей и близкие по звучанию записи.</p>
                     <h3 id="low-roar-0" class="editorial-subtitle">Low Roar — 0</h3>
                     <p class="article-paragraph">Мягкая электроника, акустические инструменты и хрупкий вокал. Песни развиваются неторопливо, оставляя много пространства между звуками. Начните с Breathe In и I’ll Keep Coming.</p>
-                    <h3 id="heroes-and-villains" class="editorial-subtitle">Metro Boomin — HEROES &amp; VILLAINS</h3>
+                    <h3 class="editorial-subtitle">Metro Boomin — HEROES &amp; VILLAINS</h3>
                     <p class="article-paragraph">Глубокий бас, мрачные синтезаторы и выразительные переходы связывают треки между собой. Разные голоса меняют характер песен, сохраняя общую кинематографическую атмосферу.</p>
                     <p class="article-paragraph">Для дальнейшего знакомства: MUTEMATH — Odd Soul, FINNEAS — Optimist и Woodkid — The Golden Age. Все 60 альбомов собраны в каталоге.</p>
                     <p class="more"><a class="button" href="table.html">Подробнее »</a></p>
-                </div>
-            </div><!--
-            --><div class="column sidebar">
-                <div class="album-card card-gap" id="the-search">
-                    <img src="images/the-search.jpg" alt="Обложка The Search" class="card-image">
+                
+                    </div>
+                </article>
+            </div>
+            <aside class="sidebar" aria-label="Другие альбомы">
+                <article class="album-card" tabindex="-1" id="the-search">
                     <div class="card-text">
                         <h2 class="card-title">NF — The Search</h2>
                         <p class="card-paragraph">Личные тексты, струнные и тяжёлые ударные. Для первого знакомства — The Search, Leave Me Alone и Time.</p>
                         <details>
                             <summary class="button">Подробнее »</summary>
                             <p class="card-paragraph detail-paragraph">2019 год, 20 композиций. В The Search NF обращается к темам тревоги, внутреннего конфликта и поиска себя. Кинематографичные аранжировки усиливают личную интонацию текстов.</p>
-                        </details>
-                    </div>
-                </div>
-                <div class="album-card card-gap" id="hit-me-hard-and-soft">
-                    <img src="images/hit-me-hard-and-soft.jpg" alt="Обложка HIT ME HARD AND SOFT" class="card-image">
+                        </details></div>
+                    <img src="images/the-search.jpg" alt="Обложка The Search" class="card-image">
+                </article>
+                <article class="album-card" tabindex="-1" id="hit-me-hard-and-soft">
                     <div class="card-text">
                         <h2 class="card-title">Billie Eilish</h2>
                         <p class="card-paragraph">HIT ME HARD AND SOFT: тихий вокал, резкие изменения динамики и переходы от акустики к электронике.</p>
                         <details>
                             <summary class="button">Подробнее »</summary>
                             <p class="card-paragraph detail-paragraph">2024 год, 10 композиций. Альбом интересно слушать по порядку: его настроение постепенно меняется. Среди характерных песен — CHIHIRO, BIRDS OF A FEATHER и THE GREATEST.</p>
-                        </details>
-                    </div>
-                </div>
-                <div class="album-card" id="elfiyskaya-rukopis">
-                    <img src="images/elfiyskaya-rukopis.jpg" alt="Обложка Эльфийская рукопись" class="card-image">
+                        </details></div>
+                    <img src="images/hit-me-hard-and-soft.jpg" alt="Обложка HIT ME HARD AND SOFT" class="card-image">
+                </article>
+                <article class="album-card" tabindex="-1" id="elfiyskaya-rukopis">
                     <div class="card-text">
                         <h2 class="card-title">Эпидемия</h2>
                         <p class="card-paragraph">«Эльфийская рукопись» — метал-опера с фэнтезийным сюжетом, яркими героями и большими припевами.</p>
                         <details>
                             <summary class="button">Подробнее »</summary>
                             <p class="card-paragraph detail-paragraph">2004 год, 12 композиций в выбранном издании. Быстрые гитарные партии чередуются с лирическими эпизодами. Разные вокальные партии помогают различать героев. Включён бонусный трек «Всадник из льда».</p>
+                        </details></div>
+                    <img src="images/elfiyskaya-rukopis.jpg" alt="Обложка Эльфийская рукопись" class="card-image">
+                </article>
+                <article class="album-card" tabindex="-1" id="heroes-and-villains">
+                    <div class="card-text">
+                        <h2 class="card-title">Metro Boomin</h2>
+                        <p class="card-paragraph">HEROES &amp; VILLAINS: глубокий бас, мрачные синтезаторы и кинематографическая атмосфера.</p>
+                        <details>
+                            <summary class="button">Подробнее »</summary>
+                            <p class="card-paragraph detail-paragraph">Разные голоса меняют характер песен, сохраняя общее настроение. Выразительные переходы связывают треки между собой.</p>
                         </details>
                     </div>
-                </div>
-            </div>
+                    <img src="images/heroes-and-villains.jpg" alt="Обложка HEROES &amp; VILLAINS" class="card-image">
+                </article>
+            </aside>
         </div>
-    </div>
-
-    <div class="footer">
+    </main>
+    <footer class="footer">
         <p>2026 · Группа Б9124-09.03.04 · Копылов И. А.</p>
-    </div>
+    </footer>
 </body>
 </html>
